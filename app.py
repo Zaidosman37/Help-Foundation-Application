@@ -1,4 +1,4 @@
-
+p
 import streamlit as st
 import numpy as np
 import pandas as pd
@@ -45,7 +45,7 @@ def main():
     fer=st.text_input("Enter the avg children born to a woman in a country-->")
     lf=st.text_input("Enter the average life expectancy in a country-->")
 
-    in_data=[ch_m,hel,imp,inc,inf,lf,fer,gdp]
+    in_data=[ch_m,exp,hel,imp,inc,inf,lf,fer,gdp]
 
     if st.button("Predict"):
         response=prediction(in_data)
